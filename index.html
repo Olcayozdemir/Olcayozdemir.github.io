@@ -302,7 +302,8 @@
     .cert { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px 26px; transition: border-color .25s; }
     .cert:hover { border-color: var(--accent); }
     .cert small { font-family: var(--mono); font-size: .76rem; color: var(--dim); }
-    .cert h3 { font-size: 1.05rem; font-weight: 600; margin: 6px 0 14px; }
+    .cert h3 { font-size: 1.05rem; font-weight: 600; margin: 6px 0 0; }
+    .cert span { display: inline-block; margin-top: 14px; }
     .cert span { font-size: .85rem; color: var(--accent); }
 
     /* contact */
@@ -364,6 +365,7 @@
     <a href="#experience" aria-label="Experience"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></a>
     <a href="#services" aria-label="Services"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></a>
     <a href="#tech" aria-label="Tech"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></a>
+    <a href="#quantum" aria-label="Quantum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="1.6" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg></a>
     <a href="#recommendation" aria-label="Recommendation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></a>
     <a href="#certs" aria-label="Certificates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg></a>
     <a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
@@ -451,20 +453,20 @@
             </a>
           </li>
           <li class="work-item reveal">
-            <a href="https://minada.vercel.app" target="_blank" rel="noopener">
+            <a href="https://minada.com.tr" target="_blank" rel="noopener">
               <h3>Minada Enerji <span class="go" aria-hidden="true">↗</span></h3>
               <span class="kind">Freelance</span>
               <p>Solar energy company site with a savings simulator that models payback for a given system, plus a blog CMS the team publishes from without touching code.</p>
-              <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Vercel</span></div>
+              <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">i18n</span></div>
             </a>
           </li>
           <li class="work-item reveal">
-            <div>
-              <h3>Hayze</h3>
+            <a href="https://hayze.studio/en" target="_blank" rel="noopener">
+              <h3>Hayze <span class="go" aria-hidden="true">↗</span></h3>
               <span class="kind">Side project</span>
               <p>A studio site and design playground: dark, grainy, fog and sodium light, built with React Three Fiber in two languages. Where I try ideas too opinionated for client work.</p>
               <div class="tags"><span class="tag">Next.js 15</span><span class="tag">React Three Fiber</span><span class="tag">WebGL</span></div>
-            </div>
+            </a>
           </li>
         </ul>
       </section>
@@ -505,18 +507,18 @@
             </div>
           </li>
           <li class="tl reveal">
+            <time>2026 · Now</time>
+            <div class="tl-body">
+              <h3>Computer Engineering</h3>
+              <div class="where">Dumlupınar University</div>
+              <p>Completed three years of coursework between 2013 and 2019, and resumed in 2026 to finish the degree.</p>
+            </div>
+          </li>
+          <li class="tl reveal">
             <time>2025</time>
             <div class="tl-body">
               <h3>Web Programming</h3>
               <div class="where">Anadolu University</div>
-            </div>
-          </li>
-          <li class="tl reveal">
-            <time>2013 · 2019</time>
-            <div class="tl-body">
-              <h3>Computer Engineering</h3>
-              <div class="where">Dumlupınar University</div>
-              <p>Three years of coursework.</p>
             </div>
           </li>
         </ol>
@@ -561,6 +563,11 @@
         </div>
       </section>
 
+      <section id="quantum">
+        <h2 class="reveal">Beyond frontend: quantum computing</h2>
+        <p class="lead reveal">Back at Dumlupınar University, I'm a member of <strong>Quantum Dumlupınar</strong>, the QTürkiye quantum student branch. We've competed in national hackathons, and I'm currently working with community members on a student group project on <strong>QAOA</strong> (Quantum Approximate Optimization Algorithm).</p>
+      </section>
+
       <section id="recommendation">
         <h2 class="reveal">In a manager's words</h2>
         <figure class="rec reveal">
@@ -577,6 +584,22 @@
       <section id="certs">
         <h2 class="reveal">Certificates</h2>
         <div class="certs">
+          <div class="cert reveal">
+            <small>IBM · Jul 2026</small>
+            <h3>Quantum Machine Learning</h3>
+          </div>
+          <div class="cert reveal">
+            <small>QWorld · Jul 2026</small>
+            <h3>QCobalt, Quantum Optimization</h3>
+          </div>
+          <div class="cert reveal">
+            <small>QWorld · Jun 2026</small>
+            <h3>QSilver, Quantum Computing and Programming</h3>
+          </div>
+          <div class="cert reveal">
+            <small>QWorld · Feb 2026</small>
+            <h3>QBronze, Introduction to Quantum Computing</h3>
+          </div>
           <a class="cert reveal" href="https://www.hackerrank.com/certificates/35f9a837402d" target="_blank" rel="noopener">
             <small>HackerRank · Aug 2024</small>
             <h3>Frontend Developer (React)</h3>
